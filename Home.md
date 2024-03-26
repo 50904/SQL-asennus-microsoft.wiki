@@ -25,6 +25,7 @@ Asennuksen jälkeen tehdään palomuurisääntö, joka sallii liikenteen TCP-por
 kaikista verkoista (toimialue, yksityiset ja julkiset verkot)
 USE [master]
 GO
+
 /****** Object:  Database [Henkilosto]    Script Date: 25/03/2024 16.41.40 ******/
 CREATE DATABASE [Henkilosto]
  CONTAINMENT = NONE
