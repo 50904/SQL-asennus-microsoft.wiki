@@ -21,10 +21,13 @@ Transaktioloki | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL
 Varmuuskopiot | `C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS\MSSQL\Backup`
 
 
+
 Asennuksen jälkeen tehdään palomuurisääntö, joka sallii liikenteen TCP-porttiin 1433
 kaikista verkoista (toimialue, yksityiset ja julkiset verkot)
 USE [master]
 GO
+
+Henkilosto varmuuskopioitu
 
 /****** Object:  Database [Henkilosto]    Script Date: 25/03/2024 16.41.40 ******/
 CREATE DATABASE [Henkilosto]
